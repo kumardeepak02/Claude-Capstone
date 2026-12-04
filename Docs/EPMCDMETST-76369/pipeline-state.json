@@ -8,6 +8,6 @@
     "implementation": {"status": "completed", "artifact": "05-implementation-summary.md", "updatedAt": "2026-12-04T15:18:47Z", "approvedAt": "2026-12-04T15:18:47Z"},
     "codeReview": {"status": "completed", "artifact": "06-code-review.md", "updatedAt": "2026-12-04T15:24:18Z", "approvedAt": "2026-12-04T15:24:18Z"},
     "verification": {"status": "completed", "artifact": "07-verification-report.md", "updatedAt": "2026-12-04T15:36:39Z", "approvedAt": "2026-12-04T15:36:39Z"},
-    "pullRequest": {"status": "awaiting_approval", "artifact": "08-pr-summary.md", "updatedAt": "2026-12-04T15:38:20Z", "approvedAt": null}
+    "pullRequest": {"status": "completed", "artifact": "08-pr-summary.md", "updatedAt": "2026-12-04T15:40:31Z", "approvedAt": "2026-12-04T15:40:31Z"}
   }
 }

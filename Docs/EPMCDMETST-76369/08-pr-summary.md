@@ -1,17 +1,17 @@
 # EPMCDMETST-76369: Pull Request Summary
 
-**APPROVED by the user. Branch, commit, push and PR are created in this stage; real SHA and PR URL/number are recorded after creation.**
+**COMPLETED. PR opened; values below come from tool output.**
 
 | Field | Value |
 |---|---|
 | Stage | 8 - Pull Request |
 | Ticket | EPMCDMETST-76369 |
-| Status | approved, in progress |
+| Status | completed |
 | Branch | `feature/EPMCDMETST-76369-hello-world-ui`  |
 | Base | `main` (origin = github.com/kumardeepak02/Claude-Capstone; `origin/main` = 1300dc5) |
 | Push target | `origin feature/EPMCDMETST-76369-hello-world-ui`  |
-| Commit SHA | none (not committed) |
-| PR URL / number | none (not opened) |
+| Commit SHA | e21f4c0044a5729e03ac022f228ba9fa8ecafedb |
+| PR URL / number | https://github.com/kumardeepak02/Claude-Capstone/pull/1 / #1 |
 | Changelog | none (skipped by user decision; no CHANGELOG.md exists) |
 
 ## Approved Scope
@@ -93,9 +93,9 @@ As in `07-verification-report.md`: type-check, lint, build pass; 5/5 tests, 100%
 | Time (UTC) | Outcome | Tool error |
 |---|---|---|
 | 2026-12-04T15:38:20Z | Proposal prepared from read-only git state; no git or GitHub write action taken | none |
-| (pending) | User approved; branch/commit/push/PR execution in progress | none yet |
+| 2026-12-04 | User approved; branch created from main (1300dc5), 24 files staged by path (verified), committed e21f4c0, pushed to origin, PR #1 opened with `gh pr create --body-file` | none |
 
 ## Outstanding Items
 - Jira source file excluded and changelog skipped by user decision.
-- After PR creation, real SHA and PR URL/number are recorded locally in an uncommitted follow-up edit.
+- This final metadata was recorded locally after PR creation and is NOT committed or pushed (the committed copy of this file holds the pre-PR text). `git show --stat HEAD` showed exactly the 24 approved files (10651 insertions). `pipeline-state.json` left for the orchestrator.
 - Open limitations: AC-3/5/6 Partial, DR-7, audit risk.
