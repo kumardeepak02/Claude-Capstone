@@ -1,0 +1,13 @@
+{
+  "ticket": "EPMCDMETST-76369",
+  "stages": {
+    "requirements": {"status": "completed", "artifact": "01-requirements.md", "updatedAt": "2026-12-04T15:06:56Z", "approvedAt": "2026-12-04T15:06:56Z"},
+    "architecture": {"status": "completed", "artifact": "02-architecture.md", "updatedAt": "2026-12-04T15:07:55Z", "approvedAt": "2026-12-04T15:07:55Z"},
+    "designReview": {"status": "completed", "artifact": "03-design-review.md", "updatedAt": "2026-12-04T15:11:24Z", "approvedAt": "2026-12-04T15:11:24Z"},
+    "implementationPlan": {"status": "completed", "artifact": "04-impl-plan.md", "updatedAt": "2026-12-04T15:12:49Z", "approvedAt": "2026-12-04T15:12:49Z"},
+    "implementation": {"status": "completed", "artifact": "05-implementation-summary.md", "updatedAt": "2026-12-04T15:18:47Z", "approvedAt": "2026-12-04T15:18:47Z"},
+    "codeReview": {"status": "completed", "artifact": "06-code-review.md", "updatedAt": "2026-12-04T15:24:18Z", "approvedAt": "2026-12-04T15:24:18Z"},
+    "verification": {"status": "completed", "artifact": "07-verification-report.md", "updatedAt": "2026-12-04T15:36:39Z", "approvedAt": "2026-12-04T15:36:39Z"},
+    "pullRequest": {"status": "completed", "artifact": "08-pr-summary.md", "updatedAt": "2026-12-04T15:40:31Z", "approvedAt": "2026-12-04T15:40:31Z"}
+  }
+}
