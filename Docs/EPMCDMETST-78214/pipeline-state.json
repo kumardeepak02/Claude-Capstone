@@ -1,0 +1,14 @@
+{
+  "ticket": "EPMCDMETST-78214",
+  "currentStage": "pullRequest",
+  "stages": {
+    "requirements": {"status": "completed", "artifact": "01-requirements.md", "updatedAt": "2026-12-10T23:45:00Z", "approvedAt": "2026-12-10T23:45:00Z"},
+    "architecture": {"status": "completed", "artifact": "02-architecture.md", "updatedAt": "2026-12-11T00:45:00Z", "approvedAt": "2026-12-11T00:45:00Z"},
+    "designReview": {"status": "completed", "artifact": "03-design-review.md", "updatedAt": "2026-12-11T01:00:00Z", "approvedAt": "2026-12-11T01:00:00Z"},
+    "implementationPlan": {"status": "completed", "artifact": "04-impl-plan.md", "updatedAt": "2026-12-11T01:15:00Z", "approvedAt": "2026-12-11T01:15:00Z"},
+    "implementation": {"status": "completed", "artifact": "05-implementation-summary.md", "updatedAt": "2026-12-11T01:45:00Z", "approvedAt": "2026-12-11T01:45:00Z"},
+    "codeReview": {"status": "completed", "artifact": "06-code-review.md", "updatedAt": "2026-12-11T02:15:00Z", "approvedAt": "2026-12-11T02:15:00Z"},
+    "verification": {"status": "completed", "artifact": "07-verification-report.md", "updatedAt": "2026-12-11T02:30:00Z", "approvedAt": "2026-12-11T02:30:00Z"},
+    "pullRequest": {"status": "awaiting_approval", "artifact": "08-pr-summary.md", "updatedAt": "2026-12-11T02:45:00Z", "approvedAt": null}
+  }
+}
