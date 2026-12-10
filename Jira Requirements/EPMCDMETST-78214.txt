@@ -1,0 +1,42 @@
+﻿=== JIRA Ticket: EPMCDMETST-78214 ===
+Summary:      As a new user testing the system setup, I want the application to display the text "Hello Claude!", So that I can verify that the development environment and deployment pipeline are working correctly
+Status:       Open
+Priority:     Low
+Type:         
+Assignee:     Unassigned
+Reporter:     Deepak Kumar2
+Labels:       
+Created:      2026-12-10 22:36:21 India Standard Time
+Updated:      2026-12-10 22:36:21 India Standard Time
+URL:          https://jiraeu.epam.com/browse/EPMCDMETST-78214
+
+--- Description ---
+#### **Acceptance Criteria:**
+ # **Given** the application has successfully compiled and started,
+ # **When** the user runs or accesses the application,
+ # **Then** the exact text `"Hello Claude!"` should be displayed as output (via console, UI, or endpoint response depending on the platform).
+
+--- Full Raw Data (every field, for completeness) ---
+{
+    "key":  "EPMCDMETST-78214",
+    "summary":  "As a new user testing the system setup, I want the application to display the text \"Hello Claude!\", So that I can verify that the development environment and deployment pipeline are working correctly",
+    "browse_url":  "https://jiraeu.epam.com/browse/EPMCDMETST-78214",
+    "description":  "#### **Acceptance Criteria:**\r\n # **Given** the application has successfully compiled and started,\r\n # **When** the user runs or accesses the application,\r\n # **Then** the exact text `\"Hello Claude!\"` should be displayed as output (via console, UI, or endpoint response depending on the platform).",
+    "status":  {
+                   "name":  "Open"
+               },
+    "issue_type":  {
+                       "name":  "Story"
+                   },
+    "priority":  {
+                     "name":  "Low"
+                 },
+    "assignee":  {
+                     "display_name":  "Unassigned"
+                 },
+    "reporter":  {
+                     "display_name":  "Deepak Kumar2"
+                 },
+    "created":  "2026-12-10 22:36:21 India Standard Time",
+    "updated":  "2026-12-10 22:36:21 India Standard Time"
+}
